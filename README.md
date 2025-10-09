@@ -61,7 +61,7 @@ A collection of ML models built for real-world datasets — from regression to c
 ### 🌐 Connect with Me
 <p align="left">
   <a href="https://in.linkedin.com/in/prince-aditya-gupta"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin" /></a>
-  <a href="mailto:guptaprinceaditya10@gmail.com"><img src="https://img.shields.io/badge/Email-guptaprinceaditya10@gmail.com-red?style=flat&logo=gmail" /></a>
+  <a href="mailto:guptaprinceaditya10@gmail.com"><img src="https://img.shields.io/badge/Email-red?-guptaprinceaditya10@gmail.com-style=flat&logo=gmail" /></a>
   <a href="https://github.com/master-PA"><img src="https://img.shields.io/badge/GitHub-black?style=flat&logo=github" /></a>
 </p>
 
