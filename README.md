@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Aditya Gupta
+# 👋 Hi, I'm Prince Aditya Gupta
 
 ### 💻 Full Stack Developer | 🧠 AI & Machine Learning Enthusiast | 🎓 Lifelong Learner  
 
@@ -13,7 +13,7 @@ Currently, I’m working on projects involving **Flask**, **Python**, **Machine 
 - 🌱 I’m learning: **Deep Learning, Flask APIs, and Cloud Deployment (Render, GitHub Pages)**
 - 👯 I’m looking to collaborate on: **AI + Web development projects**
 - 💬 Ask me about: **Python, Flask, Machine Learning, and Data Science**
-- 📫 How to reach me: **[LinkedIn](https://www.linkedin.com/in/aditya-gupta)** | **[Email](mailto:youremail@example.com)**
+- 📫 How to reach me: **[LinkedIn](https://www.linkedin.com/in/prince-aditya-gupta)** | **[Email](mailto:guptaprinceaditya10@gmail.com)**
 - ⚡ Fun fact: I love blending creativity with logic — whether it’s coding, designing, or solving math problems.
 
 ---
@@ -31,9 +31,9 @@ Currently, I’m working on projects involving **Flask**, **Python**, **Machine 
 ---
 
 ### 📈 GitHub Stats
-![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=AdityaGupta&show_icons=true&theme=tokyonight)
+![Aditya's GitHub stats](https://github-readme-stats.vercel.app/api?username=master-PA&show_icons=true&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AdityaGupta&layout=compact&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=master-PA&layout=compact&theme=tokyonight)
 
 ---
 
@@ -61,7 +61,7 @@ A collection of ML models built for real-world datasets — from regression to c
 ### 🌐 Connect with Me
 <p align="left">
   <a href="https://in.linkedin.com/in/prince-aditya-gupta"><img src="https://img.shields.io/badge/LinkedIn-blue?style=flat&logo=linkedin" /></a>
-  <a href="mailto:guptaprinceaditya10@gmail.com"><img src="https://img.shields.io/badge/Email-red?style=flat&logo=gmail" /></a>
+  <a href="mailto:guptaprinceaditya10@gmail.com"><img src="https://img.shields.io/badge/Email-guptaprinceaditya10@gmail.com-red?style=flat&logo=gmail" /></a>
   <a href="https://github.com/master-PA"><img src="https://img.shields.io/badge/GitHub-black?style=flat&logo=github" /></a>
 </p>
 
